@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 6" fill="none" aria-hidden="true">
+  <line
+    x1="0"
+    y1="3"
+    x2="240"
+    y2="3"
+    stroke="#666666"
+    stroke-width="2.5"
+    stroke-dasharray="10 8"
+    stroke-linecap="butt"
+  >
+    <animate
+      attributeName="stroke-dashoffset"
+      from="0"
+      to="-36"
+      dur="1.1s"
+      repeatCount="indefinite"
+    />
+  </line>
+</svg>
